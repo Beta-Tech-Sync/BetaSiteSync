@@ -1,0 +1,23 @@
+Subject: [PATCH] feat: Initial project setup and IDE configuration
+---
+Index: .idea/deploymentTargetSelector.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.idea/deploymentTargetSelector.xml b/.idea/deploymentTargetSelector.xml
+--- a/.idea/deploymentTargetSelector.xml	(revision c1ab68bacb0481734cd16d35bb3d7656182e73ce)
++++ b/.idea/deploymentTargetSelector.xml	(revision 1e952dd92992b1fb26c3ca697e0fba94d709046d)
+@@ -4,10 +4,10 @@
+     <selectionStates>
+       <SelectionState runConfigName="app">
+         <option name="selectionMode" value="DROPDOWN" />
+-        <DropdownSelection timestamp="2026-11-13T07:59:15.843292700Z">
++        <DropdownSelection timestamp="2026-11-13T10:05:37.142860100Z">
+           <Target type="DEFAULT_BOOT">
+             <handle>
+-              <DeviceId pluginId="PhysicalDevice" identifier="serial=RFCXB0FHFLT" />
++              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\Tony\.android\avd\SiteSync_Pixel_2.avd" />
+             </handle>
+           </Target>
+         </DropdownSelection>
